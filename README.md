@@ -31,6 +31,7 @@ Each repository below explains one area of my work in plain English: the problem
 | [kafka-event-driven-architecture](https://github.com/prashanth-konakala/kafka-event-driven-architecture) | Services communicating through events instead of direct calls | Decoupled, resilient integration |
 | [finops-cloud-cost-optimisation](https://github.com/prashanth-konakala/finops-cloud-cost-optimisation) | Understanding and reducing cloud bills without hurting reliability | 20% cloud cost savings |
 | [kubernetes-observability-stack](https://github.com/prashanth-konakala/kubernetes-observability-stack) | Seeing inside Kubernetes: dashboards, alerts and SLOs | Faster diagnosis on EKS |
+| [Architectures](https://github.com/prashanth-konakala/Architectures) | Reference architectures: EKS, ECS, multi-region, Kafka, blue-green | Documentation with diagrams in nine folders |
 
 ## Tech stack
 
@@ -45,11 +46,14 @@ Each repository below explains one area of my work in plain English: the problem
 
 ## Certifications
 
-- AWS Certified SysOps Administrator - Associate
-- Certified Kubernetes Application Developer (CKAD)
-- HashiCorp Certified: Terraform Associate
-- FinOps Certified Practitioner
-- AWS Certified Cloud Practitioner
+| Certification | Issuer | Date / validity |
+| --- | --- | --- |
+| HashiCorp Certified: Terraform Associate | HashiCorp | Sep 2025 - Sep 2027 |
+| AWS Certified SysOps Administrator - Associate | Amazon Web Services | Aug 2024 - Aug 2027 |
+| Certified Kubernetes Application Developer (CKAD) | CNCF / Linux Foundation | Jan 2024 |
+| AWS Certified Cloud Practitioner | Amazon Web Services | Sep 2023 |
+| FinOps Certified Practitioner | FinOps Foundation | Completed |
+| SRE Concepts (internal) | JPMorgan Chase & Co. | Sep 2023 |
 
 ## Connect
 
