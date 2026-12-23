@@ -46,14 +46,14 @@ Each repository below explains one area of my work in plain English: the problem
 
 ## Certifications
 
-| Certification | Issuer | Date / validity |
-| --- | --- | --- |
-| HashiCorp Certified: Terraform Associate | HashiCorp | Sep 2025 - Sep 2027 |
-| AWS Certified SysOps Administrator - Associate | Amazon Web Services | Aug 2024 - Aug 2027 |
-| Certified Kubernetes Application Developer (CKAD) | CNCF / Linux Foundation | Jan 2024 |
-| AWS Certified Cloud Practitioner | Amazon Web Services | Sep 2023 |
-| FinOps Certified Practitioner | FinOps Foundation | Completed |
-| SRE Concepts (internal) | JPMorgan Chase & Co. | Sep 2023 |
+| Certification | Issuer |
+| --- | --- |
+| HashiCorp Certified: Terraform Associate | HashiCorp |
+| AWS Certified SysOps Administrator - Associate | Amazon Web Services |
+| Certified Kubernetes Application Developer (CKAD) | CNCF / Linux Foundation |
+| AWS Certified Cloud Practitioner | Amazon Web Services |
+| FinOps Certified Practitioner | FinOps Foundation |
+| SRE Concepts (internal) | JPMorgan Chase & Co. |
 
 ## Connect
 
