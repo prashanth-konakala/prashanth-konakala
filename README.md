@@ -17,6 +17,21 @@ I build and operate reliable, observable and cost-aware cloud platforms, with a 
 - Work with event streaming using **Apache Kafka** and **Avro**
 - Practise FinOps to optimise cloud spend - **20% cost reduction**
 
+## Case studies
+
+Each repository below explains one area of my work in plain English: the problem, the approach, the tools explained simply, and the results. They are learning/portfolio case studies in progress, not production code.
+
+| Case study | In one line | Result |
+| --- | --- | --- |
+| [terraform-aws-ecs-platform](https://github.com/prashanth-konakala/terraform-aws-ecs-platform) | Building a container platform on AWS with Terraform | Reliable, observable, cost-aware platform design |
+| [multi-region-aws-disaster-recovery](https://github.com/prashanth-konakala/multi-region-aws-disaster-recovery) | Keeping services online even if one cloud region fails | 99.99% uptime, MTTR -30% |
+| [spinnaker-blue-green-deployments](https://github.com/prashanth-konakala/spinnaker-blue-green-deployments) | Releasing software safely by switching between two identical stages | 50% faster deployments, 25% fewer rollbacks |
+| [aiops-observability-splunk-dynatrace](https://github.com/prashanth-konakala/aiops-observability-splunk-dynatrace) | Spotting and fixing problems before users notice | Earlier detection, faster recovery |
+| [performance-engineering-jmeter-blazemeter](https://github.com/prashanth-konakala/performance-engineering-jmeter-blazemeter) | Load, stress and capacity testing explained simply | 30% throughput improvement |
+| [kafka-event-driven-architecture](https://github.com/prashanth-konakala/kafka-event-driven-architecture) | Services communicating through events instead of direct calls | Decoupled, resilient integration |
+| [finops-cloud-cost-optimisation](https://github.com/prashanth-konakala/finops-cloud-cost-optimisation) | Understanding and reducing cloud bills without hurting reliability | 20% cloud cost savings |
+| [kubernetes-observability-stack](https://github.com/prashanth-konakala/kubernetes-observability-stack) | Seeing inside Kubernetes: dashboards, alerts and SLOs | Faster diagnosis on EKS |
+
 ## Tech stack
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white) ![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=flat&logo=dynatrace&logoColor=white)
@@ -35,14 +50,6 @@ I build and operate reliable, observable and cost-aware cloud platforms, with a 
 - HashiCorp Certified: Terraform Associate
 - FinOps Certified Practitioner
 - AWS Certified Cloud Practitioner
-
-## Featured projects
-
-### [terraform-aws-ecs-platform](https://github.com/prashanth-konakala/terraform-aws-ecs-platform)
-
-A learning and portfolio project exploring a Terraform-managed AWS ECS platform: VPC, Application Load Balancer, ECR, ECS (Fargate/EC2), autoscaling, blue-green releases, observability and FinOps tagging.
-
-More DevOps, SRE, AIOps and FinOps portfolio projects are planned.
 
 ## Connect
 
